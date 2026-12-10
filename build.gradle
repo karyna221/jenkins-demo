@@ -43,7 +43,7 @@ docker {
 dockerRun {
 	name "${project.name}-container"
 	image imageName
-	ports '8081:8081'
+	ports '8081:8080'
 	env 'SPRING_PROFILES_ACTIVE': 'dev'
 	daemonize true
 	clean false
